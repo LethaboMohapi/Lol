@@ -231,3 +231,54 @@ footer {
     transition: none;
   }
 }
+
+/* Center the profile content and keep the layout balanced on all screens. */
+.profile {
+  width: min(100%, 52rem);
+  margin-inline: auto;
+  text-align: center;
+}
+
+.profile h1 {
+  max-width: none;
+  margin-inline: auto;
+}
+
+.profile .intro,
+.profile section p {
+  margin-inline: auto;
+}
+
+.profile .skills {
+  justify-content: center;
+}
+
+.profile footer {
+  display: flex;
+  justify-content: center;
+}
+
+/* Transparent electric-blue glass effect for the GitHub button. */
+.profile footer a {
+  justify-content: center;
+  border: 1px solid rgb(25 200 255 / 72%);
+  background: rgb(25 200 255 / 12%);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 16%),
+    0 0 1.25rem rgb(25 200 255 / 24%),
+    0 0 2.5rem rgb(22 139 255 / 12%);
+}
+
+.profile footer a:hover,
+.profile footer a:focus-visible {
+  border-color: rgb(72 216 255 / 95%);
+  background: rgb(25 200 255 / 24%);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 22%),
+    0 0 1.5rem rgb(25 200 255 / 42%),
+    0 0 3rem rgb(22 139 255 / 28%);
+  transform: translateY(-2px);
+}
+

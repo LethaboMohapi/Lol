@@ -1,6 +1,6 @@
 :root {
   color-scheme: dark;
-  --background: #050914;
+  --background: #02040a;
   --surface: rgb(15 24 42 / 78%);
   --surface-strong: rgb(20 35 59 / 82%);
   --ink: #f4f9ff;
@@ -24,9 +24,9 @@ body {
   padding-top: clamp(6rem, 12vw, 8rem);
   overflow-x: hidden;
   background:
-    radial-gradient(circle at 15% 15%, rgb(25 200 255 / 16%), transparent 23rem),
-    radial-gradient(circle at 85% 80%, rgb(22 139 255 / 18%), transparent 26rem),
-    linear-gradient(135deg, #030711 0%, #0b1425 52%, #050914 100%);
+    radial-gradient(circle at 15% 15%, rgb(25 200 255 / 14%), transparent 23rem),
+    radial-gradient(circle at 85% 80%, rgb(22 139 255 / 22%), transparent 26rem),
+    linear-gradient(135deg, #000000 0%, #030817 42%, #06245f 72%, #0755c9 100%);
   color: var(--ink);
   font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   line-height: 1.65;
